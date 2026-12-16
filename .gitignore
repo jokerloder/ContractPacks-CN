@@ -1,0 +1,14 @@
+# 备份与临时
+backup/
+*.bak
+*.bak_*
+__pycache__/
+*.pyc
+
+# 校验中间文件
+used.txt
+defined.txt
+todo.tsv
+
+# 上游原包（不入库）
+upstream/
