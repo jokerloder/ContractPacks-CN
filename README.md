@@ -99,26 +99,33 @@ CONTRACT_TYPE
 ```
 ContractPacks-CN/
 ├── analysis/
-│   ├── scan.py         扫描器
-│   └── keys.json       键表（5400 条 / 1352 唯一）
-├── backup/             原文件备份
-├── patches/            改造后的 cfg
-├── Localization/       词典
-└── docs/               文档
+│   ├── scan.py             扫描器（生成 keys.json）
+│   ├── keys.json           键表（5400 条 / 1352 唯一）
+│   ├── field_scan.py       按块类型统计
+│   └── field_coverage.json 字段覆盖明细
+├── backup/                 原文件备份（不入库）
+├── patches/                改造后的 cfg
+├── Localization/           词典
+└── docs/                   文档
 ```
 
----
+## 文档
+
+| 文档 | 内容 |
+|---|---|
+| [`docs/任务包清单.md`](docs/任务包清单.md) | 8 个包的清单、主题、术语、推进顺序 |
+| [`docs/字段覆盖范围.md`](docs/字段覆盖范围.md) | 5 种块的 title 语义、字段处理规则、待确认项 |
+| [`docs/交接文档.md`](docs/交接文档.md) | 跨会话交接：进度、下一步、坑 |
 
 ## 工作量
 
 | 指标 | 数值 |
 |---|---:|
-| 扫描到的文本条目 | 5400 |
-| 唯一键 | 5400 |
+| 文本条目（出现次数） | 4939 |
 | **唯一文本** | **1352** |
-| 重复率 | 75% |
+| 重复率 | 73% |
 
-重复来自 `agent`（机构名）、`genericTitle` 等在多个任务里复用。
+重复来自 `agent`（机构名）、`PARAMETER.title` 等在多个任务里复用。
 
 CEContracts 一个包就占 606 条（45%）。
 

@@ -1,0 +1,89 @@
+{
+ "stats": {
+  "agent": 409,
+  "CONTRACT_TYPE.title": 137,
+  "PARAMETER.title": 1495,
+  "REQUIREMENT.title": 892,
+  "BEHAVIOUR.title": 32,
+  "description": 417,
+  "synopsis": 411,
+  "completedMessage": 446,
+  "genericTitle": 83,
+  "genericDescription": 70,
+  "text": 45,
+  "DATA.title": 502
+ },
+ "by_pack": {
+  "AnomalySurveyor": {
+   "CONTRACT_TYPE.title": 16,
+   "PARAMETER.title": 26,
+   "REQUIREMENT.title": 11,
+   "DATA.title_visible": 0,
+   "DATA.title_hidden": 0,
+   "other": 16
+  },
+  "CC-CP-SCANSat": {
+   "CONTRACT_TYPE.title": 12,
+   "PARAMETER.title": 32,
+   "REQUIREMENT.title": 0,
+   "DATA.title_visible": 0,
+   "DATA.title_hidden": 0,
+   "other": 0
+  },
+  "CEContracts": {
+   "CONTRACT_TYPE.title": 59,
+   "PARAMETER.title": 1306,
+   "REQUIREMENT.title": 807,
+   "DATA.title_visible": 374,
+   "DATA.title_hidden": 77,
+   "other": 16
+  },
+  "ExplorationPlus": {
+   "CONTRACT_TYPE.title": 8,
+   "PARAMETER.title": 21,
+   "REQUIREMENT.title": 10,
+   "DATA.title_visible": 5,
+   "DATA.title_hidden": 0,
+   "other": 0
+  },
+  "KerbinSpaceStation": {
+   "CONTRACT_TYPE.title": 19,
+   "PARAMETER.title": 81,
+   "REQUIREMENT.title": 29,
+   "DATA.title_visible": 29,
+   "DATA.title_hidden": 0,
+   "other": 0
+  },
+  "RAD": {
+   "CONTRACT_TYPE.title": 7,
+   "PARAMETER.title": 7,
+   "REQUIREMENT.title": 11,
+   "DATA.title_visible": 1,
+   "DATA.title_hidden": 14,
+   "other": 0
+  },
+  "RemoteTech": {
+   "CONTRACT_TYPE.title": 0,
+   "PARAMETER.title": 7,
+   "REQUIREMENT.title": 4,
+   "DATA.title_visible": 0,
+   "DATA.title_hidden": 0,
+   "other": 0
+  },
+  "Tourism": {
+   "CONTRACT_TYPE.title": 16,
+   "PARAMETER.title": 15,
+   "REQUIREMENT.title": 20,
+   "DATA.title_visible": 2,
+   "DATA.title_hidden": 0,
+   "other": 0
+  }
+ },
+ "totals": {
+  "CONTRACT_TYPE.title": 137,
+  "PARAMETER.title": 1495,
+  "REQUIREMENT.title": 892,
+  "DATA.title_visible": 411,
+  "DATA.title_hidden": 91
+ }
+}
