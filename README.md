@@ -2,7 +2,7 @@
 
 > KSP 1.12.x 自定义任务包汉化
 > 目标：ContractConfigurator 任务包系列
-> 状态：摸底完成，待开工
+> 状态：**汉化完成**（5230 处 `Format()` 调用 / 2186 个词典键 / 22 个词典文件）
 
 ---
 
@@ -25,17 +25,18 @@ KSP 的自定义任务由 **ContractConfigurator**（CC）驱动。任务包本�
 
 ### 任务包
 
-| 任务包 | 唯一文本 | 状态 |
-|---|---:|---|
-| RAD | 49 | ❌ 未汉化 |
-| RemoteTech | 32 | ❌ 未汉化 |
-| ExplorationPlus | 51 | ❌ 未汉化 |
-| CC-CP-SCANSat | 75 | ❌ 未汉化 |
-| Tourism | 104 | ❌ 未汉化 |
-| AnomalySurveyor | 166 | ❌ 未汉化 |
-| KerbinSpaceStation | 269 | ❌ 未汉化 |
-| CEContracts | 606 | ❌ 未汉化 |
-| **合计** | **1352** | — |
+| 任务包 | `Format()` 调用 | 唯一键 | 状态 |
+|---|---:|---:|---|
+| CEContracts（主线） | 2190 | — | ✅ 完成 |
+| CEContracts（GPP 版） | 2068 | — | ✅ 完成 |
+| KerbinSpaceStation | 351 | 347 | ✅ 完成 |
+| AnomalySurveyor | 206 | 200 | ✅ 完成 |
+| Tourism | 126 | 126 | ✅ 完成 |
+| CC-CP-SCANSat | 112 | 101 | ✅ 完成 |
+| RemoteTech | 100 | 73 | ✅ 完成 |
+| RAD | 61 | 61 | ✅ 完成 |
+| ExplorationPlus | 146 | 73 | ✅ 完成 |
+| **合计** | **5230** | **2186** | — |
 
 ---
 
@@ -115,18 +116,31 @@ ContractPacks-CN/
 |---|---|
 | [`docs/任务包清单.md`](docs/任务包清单.md) | 8 个包的清单、主题、术语、推进顺序 |
 | [`docs/字段覆盖范围.md`](docs/字段覆盖范围.md) | 5 种块的 title 语义、字段处理规则、待确认项 |
+| [`docs/术语表.md`](docs/术语表.md) | 统一译法（权威） |
+| [`docs/字段支持矩阵.md`](docs/字段支持矩阵.md) | 哪些字段支持 `Format()`，依据源码行号 |
+| [`docs/陷阱清单.md`](docs/陷阱清单.md) | 8 类坑位，含后果与规避 |
+| [`docs/工作总结.md`](docs/工作总结.md) | 本次完整总结 |
 
 ## 工作量
 
 | 指标 | 数值 |
 |---|---:|
-| 文本条目（出现次数） | 4939 |
-| **唯一文本** | **1352** |
-| 重复率 | 73% |
+| `Format()` 调用点 | 5230 |
+| **词典键** | **2186** |
+| 词典文件 | 22 |
+| 备份文件 | 234 |
 
-重复来自 `agent`（机构名）、`PARAMETER.title` 等在多个任务里复用。
+词典键数少于调用点数，是因为同一文本（如「Network established」）在多个任务里复用同一个键。
 
-CEContracts 一个包就占 606 条（45%）。
+### 刻意保留英文的部分
+
+| 项 | 数量 | 原因 |
+|---|---:|---|
+| `Find` 系列 `DATA.title` | 267 | Kcalbeloh 兼容补丁用 `HAS[#title[Find?Moons]]` 选择器 |
+| `WAYPOINT.name` | 54 | 走裸 `GetValue`，`Format()` 不被求值 |
+| RAD `hidden=true` 的 `DATA.title` | 15 | 玩家看不到 |
+| `agent` 字段 | 124 | 是主键，改中文会导致合约找不到机构 |
+| 天体名 | 全部 | Moho/Eve/Duna/Jool 等 |
 
 ---
 
