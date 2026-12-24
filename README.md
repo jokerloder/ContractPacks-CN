@@ -6,6 +6,36 @@
 
 ---
 
+## ⚠️ 重要：与第三方汉化包的覆盖冲突
+
+若你同时安装了 **Chinese Mod Patches（`0000Tinygrox_CNPatches`）**，它的 ModuleManager 补丁会在载入时**覆盖**本汉化对以下任务包的合同文本，导致这些包显示的不是本项目的译文：
+
+| 任务包 | 被覆盖合同 |
+|---|---:|
+| Tourism | 16 / 16 |
+| KerbinSpaceStation（BasesandStations） | 28 / 28 |
+| ExplorationPlus | 8 / 8 |
+| RAD | 仅组名（displayName / tip） |
+
+**处理（二选一）**：
+
+- **以本汉化为准** → 删除 `0000Tinygrox_CNPatches/ContractPacks/` 下的 `Tourism`、`BasesAndStations`、`ExplorationPlus` 三个子目录；
+- **以 Tinygrox 为准** → 不安装本汉化的 `Tourism` / `KerbinSpaceStation` / `ExplorationPlus`，其余四个包与之不冲突，可共存。
+
+不处理不会导致崩溃，但这三个包会是 Tinygrox 的译文。详见 [安装说明](docs/安装说明.md) 与 [发布说明](RELEASE.md)。
+
+---
+
+## 安装（三步）
+
+1. 先装原版任务包（版本基线见 [安装说明](docs/安装说明.md)）+ ContractConfigurator **2.14.0**。
+2. 解压 `dist/ContractPacks-CN-v1.0.0.zip`，把其中 `GameData` 覆盖到 `<KSP>/GameData`。
+3. 游戏语言设为 **简体中文（zh-cn）**；切回 English 即英文。
+
+> 也可直接从仓库的 [`patches/GameData`](patches/GameData) 取覆盖文件（内容与成品包一致）。
+
+---
+
 ## 这是什么
 
 KSP 的自定义任务由 **ContractConfigurator**（CC）驱动。任务包本身是 cfg 文件，
@@ -38,11 +68,15 @@ KSP 的自定义任务由 **ContractConfigurator**（CC）驱动。任务包本�
 | ExplorationPlus | 146 | 73 | ✅ 完成 |
 | **合计** | **5230** | **2186** | — |
 
+> 注：各包数字为编写时统计，复查实测略有出入；总计 **5230 调用点 / 2186 键** 已复核一致（见 [复查报告](docs/复查报告-2026-12-25.md)）。
+
 ---
 
 ## 技术路线
 
 ContractConfigurator 的任务包文本**不走 KSP 的 `#LOC` 机制**，这是关键差异。
+
+> ⚠️ 待复核：复查发现本机数据与该论断存在矛盾（第三方 Tinygrox 用 `#LOC_` 的补丁实际显示为中文）。"`#LOC_` 完全失效"可能表述过强，建议按 [复查报告](docs/复查报告-2026-12-25.md) 第五节做一次 A/B 对照后再定论。
 
 ### 为什么不能用 `#LOC_`
 
@@ -99,27 +133,35 @@ CONTRACT_TYPE
 
 ```
 ContractPacks-CN/
-├── analysis/
-│   ├── scan.py             扫描器（生成 keys.json）
-│   ├── keys.json           键表（5400 条 / 1352 唯一）
-│   ├── field_scan.py       按块类型统计
-│   └── field_coverage.json 字段覆盖明细
+├── patches/
+│   └── GameData/           覆盖式汉化文件（171 个：任务包 cfg + 词典 + CC zh-cn.cfg）
+├── dist/
+│   ├── ContractPacks-CN-v1.0.0.zip   成品包（解压覆盖 GameData）
+│   ├── manifest.json                 逐文件 sha256 清单
+│   └── VERIFY.txt                    打包自检结果
+├── scripts/
+│   └── build_package.py    从 GameData 生成 patches/ 与 dist/ 成品
+├── analysis/               扫描与统计脚本（keys.json / field_*.py）
 ├── backup/                 原文件备份（不入库）
-├── patches/                改造后的 cfg
-├── Localization/           词典
-└── docs/                   文档
+├── docs/                   文档（含安装说明、复查报告、路线E 等）
+├── RELEASE.md              发布说明（每次发版必带冲突声明）
+└── README.md
 ```
+
+> 生成成品：`python scripts/build_package.py`（只读 `<KSP>/GameData`，产物写入 `patches/` 与 `dist/`）。
 
 ## 文档
 
 | 文档 | 内容 |
 |---|---|
+| [`docs/安装说明.md`](docs/安装说明.md) | 前置版本、安装/冲突/排错/回滚 |
+| [`docs/复查报告-2026-12-25.md`](docs/复查报告-2026-12-25.md) | 只读复查：完整性核验、覆盖冲突、缺陷清单 |
 | [`docs/任务包清单.md`](docs/任务包清单.md) | 8 个包的清单、主题、术语、推进顺序 |
 | [`docs/字段覆盖范围.md`](docs/字段覆盖范围.md) | 5 种块的 title 语义、字段处理规则、待确认项 |
 | [`docs/术语表.md`](docs/术语表.md) | 统一译法（权威） |
-| [`docs/字段支持矩阵.md`](docs/字段支持矩阵.md) | 哪些字段支持 `Format()`，依据源码行号 |
-| [`docs/陷阱清单.md`](docs/陷阱清单.md) | 8 类坑位，含后果与规避 |
-| [`docs/工作总结.md`](docs/工作总结.md) | 本次完整总结 |
+| [`docs/路线E-ContractConfigurator.md`](docs/路线E-ContractConfigurator.md) | 路线 E 补充章节（字段矩阵、陷阱、示例） |
+| [`docs/工作总结.md`](docs/工作总结.md) | 本次完整总结（含字段支持矩阵、八类陷阱） |
+| [`RELEASE.md`](RELEASE.md) | 发布说明与发版必带清单 |
 
 ## 工作量
 

@@ -1,0 +1,12 @@
+ContractPacks-CN v1.0.0 自检
+生成时间: 2026-12-25T01:51:05
+{
+ "files": 171,
+ "fmt_calls": 5304,
+ "keys_used": 2182,
+ "dict_en": 2186,
+ "dict_zh": 2583,
+ "dict_total": 2583,
+ "missing_keys": [],
+ "problems": []
+}

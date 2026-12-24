@@ -1,0 +1,862 @@
+{
+ "version": "1.0.0",
+ "built_at": "2026-12-25T01:51:05",
+ "gamedata_source": "E:\\Kerbal Space Program\\GameData",
+ "files": [
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\AnomalySurveyor.cfg",
+   "bytes": 308,
+   "sha256": "f6f66940b0bc2205bb2564f6105160653f63eda9947257bfc3de800bf3f1332e"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Bop_DeadKraken.cfg",
+   "bytes": 2845,
+   "sha256": "11abba3a512b16760187dd5812dadc7779881ec9b3a27e534eda3f0f31d4bf28"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Duna_Face.cfg",
+   "bytes": 3349,
+   "sha256": "d64708be8abaa15f469c84ce7e9f50a386e2330c372f553ee5b221cb27e35758"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Duna_MSL.cfg",
+   "bytes": 2933,
+   "sha256": "87bbbacabc0236e0c6ddd90ea1872e7e8e1762aa328c4f6935dca5258228a1d5"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Jool_Monolith.cfg",
+   "bytes": 4462,
+   "sha256": "1580613ec4e2483cf21774e3b9de71763853312d91ea9c932374c688e7f89fe1"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Kerbin_IslandAirfield.cfg",
+   "bytes": 3921,
+   "sha256": "7e29b11f60ab264204d03fc41fd934cf5dced26019f055d327522cae90d62d67"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Kerbin_Monolith.cfg",
+   "bytes": 2637,
+   "sha256": "22fad3d0df132321a080f1ded2deb6c7eef43198f30eda2545b23a3e985fc0b9"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Kerbin_Monolith_Additional.cfg",
+   "bytes": 6679,
+   "sha256": "7fd96de5302c401ee2a313fcc184cd261f368920ab9f72a48e9ccf3e97408ff1"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Kerbin_Pyramids.cfg",
+   "bytes": 3252,
+   "sha256": "1b20029f9e8b266a83e2fe8fc3322172869494587277267d58af405d258e6804"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Kerbin_UFO.cfg",
+   "bytes": 2932,
+   "sha256": "f3018e04ef23dcb671e48783d2a779d0a69aa53525e6938873662915bf0a6beb"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Moho_Mohole.cfg",
+   "bytes": 2898,
+   "sha256": "5bf945b65bfb53f32b7fb661b3dafa8157a6cb0afb08157a5be906c0ab81ff4f"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Mun_Memorial.cfg",
+   "bytes": 2688,
+   "sha256": "5ace4342238031e08a859bfc5df9356d8faf015a5ca0989572a118dedcbc9758"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Mun_Monolith.cfg",
+   "bytes": 7588,
+   "sha256": "88b88b0680d00591e84972a44ae911279129fe046001568655d7fb9e1f5024e5"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Mun_RockArch.cfg",
+   "bytes": 5702,
+   "sha256": "cf8d53263cffaef9638792005210de67042fb21948e142c4d4c3ee25d74e3903"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Mun_UFO.cfg",
+   "bytes": 2994,
+   "sha256": "c143e25ea370ab11c5e7cc759443ee98fff8af5d57b7b44cc2fd0eee96703f21"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\SCANsat.cfg",
+   "bytes": 197,
+   "sha256": "203bb6ff82d8c62af3965b6fe5314978912e5daae4fda088aaeccf07283ff0a0"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Tylo_Cave.cfg",
+   "bytes": 2981,
+   "sha256": "0f91c05ddb2986a96e723d50c0394e40e62a43eac2a180ccfcb70b6c10818215"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Vall_Icehenge.cfg",
+   "bytes": 3027,
+   "sha256": "336f07f1a43ab46e4fc579d0bc20f4748a4f1a8b2629185caf9354004bdbf5fb"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Agencies\\Agents.cfg",
+   "bytes": 402,
+   "sha256": "84a9b2182bd64a938608bbd80c1b9902fe39f908605af24aa0800e822b7df2ff"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Localization\\zh-cn.cfg",
+   "bytes": 50823,
+   "sha256": "b1ca1b58c584aae6d083be51336fac991e7ecf21a268db79d5f07ff99f191e8b"
+  },
+  {
+   "path": "ContractPacks\\AnomalySurveyor\\Monolith\\part.cfg",
+   "bytes": 1116,
+   "sha256": "18e7b24f77e651ca2572bd0b30e9de8f32b97d9967fd2786294ea89c40795311"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\01-KerbinLoRes.cfg",
+   "bytes": 3127,
+   "sha256": "d85524bb7ecd1a1139e26b1bc5645be683cedcde44a5ae771c0b67a988fc028d"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\02-MunLoRes.cfg",
+   "bytes": 3147,
+   "sha256": "f1e1958f8e76fa33760bd692b437f819029d4f388e3838fbbcf282b6914cb2e8"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\03-MinmusLoRes.cfg",
+   "bytes": 3705,
+   "sha256": "22bdc4cee1e61af5a1b995510abdedbfd8da5d8e228539f02bb52a9d48dc4e7c"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\04-EveLoRes.cfg",
+   "bytes": 5048,
+   "sha256": "a6570a2d8e800fbd5dc09b583b79ca666af3671b8cf6e4d662dcd7ffb0547dff"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\05-DunaLoRes.cfg",
+   "bytes": 4904,
+   "sha256": "a1c9fe332b37a0c3b3d65b1e5b652be792a1d6d9e1d555e2a028fbccd535f6d1"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\06-KerbinMultispectral.cfg",
+   "bytes": 4136,
+   "sha256": "2c4cf8ccb9da39cde246f6ba4221a1d29d987573d6d4e1ca0999ed4223d7db74"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\07a-MunMinmusMultispectral.cfg",
+   "bytes": 5880,
+   "sha256": "a7bd6c5130aa81fb4a0be84bdba5534abb24fcd312e50bcd73955d3748275929"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\07b-EveDunaMultispectral.cfg",
+   "bytes": 5496,
+   "sha256": "eb264730bcbcf66ca3d9c8db9d95fcf7fc0daf2fbe52c2d2a401ba76e3a329e1"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\08-DresLoResBiome.cfg",
+   "bytes": 3904,
+   "sha256": "269bc9f6942b90477ced5fd4f13219c34ebc8dccb83a29cd6cdeb42e7b235b43"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\09-MohoLoResBiome.cfg",
+   "bytes": 4011,
+   "sha256": "816d63e41f7c08c63dca895c4e0405ca9139148422448b02287aec14aaf0f94e"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\10-JoolLoResBiome.cfg",
+   "bytes": 11450,
+   "sha256": "d50f555f53ea7e7b7a4c821fdcfa0ad6a35fc2da74dd8ad614c7f4a11d6a71b5"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\11-EelooLoResBiome.cfg",
+   "bytes": 3803,
+   "sha256": "27b35901e07a5a2c7737c8753286ae7adc5e17856bb7bd4e0403139ab1d10eb2"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\CC-CP-SCANSat.cfg",
+   "bytes": 102,
+   "sha256": "707d2f221fee0bb6ac8e6bb3dd291ab5d826d81fc7c0a0127206964fd22f5555"
+  },
+  {
+   "path": "ContractPacks\\CC-CP-SCANSat\\Localization\\zh-cn.cfg",
+   "bytes": 38004,
+   "sha256": "39e5838c7b6bd7beb03ac2a45bb7e83f75c836bd63a6d80c3b0a49daf9ad16a3"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Changelog.cfg",
+   "bytes": 3780,
+   "sha256": "07fe737309bb4cc06f867fe9a82026cdec8233e21e91d785cac83276c7b8a45f"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\CareerEvolutionContracts.cfg",
+   "bytes": 4258,
+   "sha256": "c6761a6127a07a713a7271b610782368c11565fb40ab6893154409c8966b3d86"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\01-EarlySpaceProgram.cfg",
+   "bytes": 9413,
+   "sha256": "fa55be2b17bfb8f4dc7bfa6d6c40082d4c282ab96f81368d3623d6e0f88c05fa"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\02-Satellites.cfg",
+   "bytes": 5422,
+   "sha256": "bbb12b0b16a47b5d6615a392704461dad939795959379632014a6765b89f6de8"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\02-SatellitesExpanded.cfg",
+   "bytes": 15307,
+   "sha256": "b9661b63661c44d38ed874827bf4d525864a689e49b03bc790883599ca13151f"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\03-MoonExploration.cfg",
+   "bytes": 14613,
+   "sha256": "114178689ee90b7aadc456b0e059ae6c1acfad7842a3774f7e927b19cca9a320"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\04-MinmusExploration.cfg",
+   "bytes": 15449,
+   "sha256": "6c5dbe88b70c7722e6b2d988ff090767de532a9ee73fc8a994fb5dd04b5037e9"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\05-CrewedMilestones.cfg",
+   "bytes": 37113,
+   "sha256": "1780f31d4329b71d27c39ad595a9bfd4c3420fc11da63a6debd738d2828c61d0"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\05b-AdvancedCrewedMilestones.cfg",
+   "bytes": 10418,
+   "sha256": "7cd88cadcb2d2cc13837b29a152c3070083530df7c93e0f9e985bab51923da45"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\06-UncrewedFlybys.cfg",
+   "bytes": 40433,
+   "sha256": "ceb88eedf6dd6b221262ef367d6285320435d42493acc97932a3ea49443b152b"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\07-UncrewedOrbits.cfg",
+   "bytes": 41304,
+   "sha256": "312b04b18ca65ec0d084cce53ab397e61d04594742b8cf66a0e1a6f95886d373"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\08-UncrewedLanding.cfg",
+   "bytes": 38271,
+   "sha256": "0d116d7e5b37488458ced556856f08ea7a1c90b251ea66bcfa7837580229415a"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\09-Rovers.cfg",
+   "bytes": 34552,
+   "sha256": "68bb7872305093abae59131ba94c1896ef9af282c4721316662b33bf7592eae5"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\10-SpaceStations.cfg",
+   "bytes": 53000,
+   "sha256": "548799949b4f88d9a75acd626b1e02e92627452d62311b439360cfa37a8b4381"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\11-CrewedFlybys.cfg",
+   "bytes": 44036,
+   "sha256": "54ce5da3709e4979670f81c719a29a9f869e1c2ba49cba057f600b07671e8f3c"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\12-CrewedLanding.cfg",
+   "bytes": 40322,
+   "sha256": "e32a7c38705d5eee3136268193200bcff048e086cdf489c348af0b32ec6e4e02"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\13-SurfaceBases.cfg",
+   "bytes": 39466,
+   "sha256": "c0a622481d5121128358449cd7ed9a7281b68ce99ce52e2c06b882eb558e4a79"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\10-SpaceStationsLS\\SS_IFI_LifeSupport.cfg",
+   "bytes": 3423,
+   "sha256": "43dc198d6d051dd985b95e57e058931032c7521f3af31d782db7a76cfabf6d26"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\10-SpaceStationsLS\\SS_Snacks_LifeSupport.cfg",
+   "bytes": 3398,
+   "sha256": "cd9ebe00cbc8606f944901f3046f56a4c314be74a822d5ff912db17b17bb6b37"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\10-SpaceStationsLS\\SS_TAC_Kerbalism_LifeSupport.cfg",
+   "bytes": 4227,
+   "sha256": "21876b2bba52fd39b918db653155c5bb5c920a6b49fe767e706e141dd6b3793e"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\10-SpaceStationsLS\\SS_USI_LifeSupport.cfg",
+   "bytes": 3420,
+   "sha256": "d62f0f0a278a29d2f821737a62021d173e9f0ac3b2f91450573ae1b4a1a57d99"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\Patches\\CareerEvolution-Fixes.cfg",
+   "bytes": 1910,
+   "sha256": "8ac386d1fb6520eb38e8bd4213a3e54f317cb471ec20a57bfcc42e1e77c4f060"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\CEContracts\\Contracts\\Patches\\CareerEvolution-MPE-compatibility.cfg",
+   "bytes": 20918,
+   "sha256": "4fdbecb823921023299de6c34ebc7c0c6a1482908944922537c0df1081294870"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\CareerEvolutionContracts.cfg",
+   "bytes": 3641,
+   "sha256": "e5cabc8724c748a02711f78d561ae15587e992111d58a930b0e68f0af3225fef"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\06-UncrewedFlybys.cfg",
+   "bytes": 38081,
+   "sha256": "d3828915804df06a7465d56cd65050c6b2ae15c0cdd77508961ea6b29754ac24"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\07-UncrewedOrbits.cfg",
+   "bytes": 39194,
+   "sha256": "da552c20a207e82eeb4b6d2f53f6f5a187a35a50e1a57f4bd167c92ac61953ca"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\08-UncrewedLanding.cfg",
+   "bytes": 44586,
+   "sha256": "822c3f5e59ae0cc86c1a21a663cf79dc87bef6f5d11f78699e49b4b805d3b15f"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\09-Rovers.cfg",
+   "bytes": 56173,
+   "sha256": "6d96880e45c0a117798cfac565b910ea56e11746797c8203c7ff10f27679ca09"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\11-CrewedFlybys.cfg",
+   "bytes": 35924,
+   "sha256": "b155dd0f28a41c1579dc0555af6b9bf07a4b85b7314eb8a1c9ae7ab9be28809a"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\12-CrewedLanding.cfg",
+   "bytes": 47025,
+   "sha256": "1b16e4371baad450b253b5b023f194836408bdc5f530d055ef4869812bf4f5b8"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\13-SurfaceBases.cfg",
+   "bytes": 162706,
+   "sha256": "6fa6bf2ee8ae6d62fd1cceaa73cbe09803fa9da465c481b93d5b8cad8025e376"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\10-SpaceStationsLS\\SS_IFI_LifeSupport.cfg",
+   "bytes": 3473,
+   "sha256": "d2bf0de3a5b2f8ca3d8ca4aabb37136f994a5e5044f48171ae45366c4a1eb04c"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\10-SpaceStationsLS\\SS_Snacks_LifeSupport.cfg",
+   "bytes": 3483,
+   "sha256": "4996e7de6238b693da566c57a791e3be78b742de3461f2dfacbf64fe819d408a"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Contracts-GPP\\Contracts\\10-SpaceStationsLS\\SS_TAC_Kerbalism_LifeSupport.cfg",
+   "bytes": 4241,
+   "sha256": "dc1e91da866eef61241938d31d20726e220afd7249dd1aee14a6a136b457b0db"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-common.cfg",
+   "bytes": 6434,
+   "sha256": "920a0ac23a4800752c79ca1f14384fb19b370c6d2c5bbf9e50fe57c4f2b8645b"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-gpp.cfg",
+   "bytes": 73421,
+   "sha256": "8f4c273c236fe465aa96b127ef21bb58cc7e9a5ee9dbd42a374a4b6b94ab42de"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partA.cfg",
+   "bytes": 27605,
+   "sha256": "6c5539d403c6312ebe65a4f6c6246948ab3d7bb405f3d69f5af1a9d28c59ce04"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partB.cfg",
+   "bytes": 28417,
+   "sha256": "c7c45e3e58e7627a2c01ddc11d5630ad643ed66d2167e889e971e5eae8312647"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partC.cfg",
+   "bytes": 27648,
+   "sha256": "b1b6b9d543c4bd1baba8bc39756c18e317939b37bc8fe2d0e3cf30703ae35337"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partD.cfg",
+   "bytes": 7882,
+   "sha256": "726b9222ae6df1ee3908802ed96605f988f2f57c3f30f6b6e32fb2a28b8f482f"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partE.cfg",
+   "bytes": 23785,
+   "sha256": "6a70eca23225297ed35b4a79ea6ba658e53b4bbf87b6c0b4bdedf83bfc419a62"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partF.cfg",
+   "bytes": 19094,
+   "sha256": "d7ddc87188b5b4f23362bb779419a9addcfb0387ef9a1f58dff98ec8a50695ef"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partG.cfg",
+   "bytes": 5742,
+   "sha256": "bfcad00e60b66861b0bdefd25bcad1047fef8b6d99f620f86fcd3ead7adf27b5"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partH.cfg",
+   "bytes": 34677,
+   "sha256": "47ced28c5241e8ade6a597b9935cc5c08cc4f06ce0a91dc9eaefad1f9a1fd7a5"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partI.cfg",
+   "bytes": 9137,
+   "sha256": "8211847e12d8847be14b2de457a7188e1a3dab3042245fb09d3a915a6f2b86af"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partJ.cfg",
+   "bytes": 10039,
+   "sha256": "d928fa6c26fb9421da57194009bebb68d2ab51945ca02be1ab21e411b5c10d7f"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partK.cfg",
+   "bytes": 17694,
+   "sha256": "a524c73ea348a2340745ceda8f3dd396ea3320a2aa1333d4594c9654c9be0335"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-partL.cfg",
+   "bytes": 7418,
+   "sha256": "fada915f86b77d1b67d425f18ef5aea53703b7b568df5e6471fcfb2be588294f"
+  },
+  {
+   "path": "ContractPacks\\CEContracts\\Localization\\zh-cn-patches.cfg",
+   "bytes": 15074,
+   "sha256": "e644ef2afc469aad95fa99b1be70619fc4bc5fc008ef2eaf8b08ba374c4a506d"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BasesandStations.cfg",
+   "bytes": 485,
+   "sha256": "21e3fb001f6a27771de0646ea67ebce2ad4d338e0bd21fcb45ac762fde9af9d7"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\Agents\\StationAgent.cfg",
+   "bytes": 582,
+   "sha256": "069471ef6eca0f6410e30e7e757d02374b75da44488eab1d61fa4e6df36f7209"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseCommsLost.cfg",
+   "bytes": 3256,
+   "sha256": "c2f1701e83fa25732c19ebd443eb73cc6b48ce4752dbfc7882fe9b9c1b1703d8"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseCreate.cfg",
+   "bytes": 5034,
+   "sha256": "f23bed328f93af200e31d4525796d90b1a2084f3393f80293701e91feda18068"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseCrewRotation.cfg",
+   "bytes": 4002,
+   "sha256": "b1ed0c246144e70a5b1fb002f64bbe0d06f4ef69aceb83afb91d5d7f63c1d70a"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseExpansion.cfg",
+   "bytes": 2359,
+   "sha256": "a46fcd3783bf8d6c37d540c518fb3cd064d801a2ca6a9a33b4f24910bddf3c26"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BasePopulation.cfg",
+   "bytes": 2385,
+   "sha256": "0dc6ee50c135df1f10b78f93d284f68752b306317552782b46268ace67f35b1f"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseResupply.cfg",
+   "bytes": 2983,
+   "sha256": "4e64f8e156e63fc4bc725feffe96e59cd5c38b468a4d4ef463606fa244db0602"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseRover.cfg",
+   "bytes": 3441,
+   "sha256": "75fb8b9ae6c1607cce14e9bedbb61068de1f4e04801680cda7b9ad1afc6fafc7"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseScan.cfg",
+   "bytes": 2162,
+   "sha256": "6f195d95e63359aaf68e3e198ea34361c2a8f743a24933bebd7bb310b080a614"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseScience.cfg",
+   "bytes": 2648,
+   "sha256": "8ba668276f5bdcd667057bed060ec97dbb817687ab977499a9f195b9af07fe84"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\BaseMissions\\BaseSelf-Sufficiency.cfg",
+   "bytes": 5606,
+   "sha256": "a369af6a963010d6a9f365f6d82d6b564f1601c2066a66b48b604aacd392ce6c"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\CompatibilityPacks\\Kerbalism\\ModuleKerbalismLaboratory.cfg",
+   "bytes": 1925,
+   "sha256": "d4772339c3ed857246396f4b80f610eabb661aef2d319993ca84a222b61b6a80"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\CompatibilityPacks\\StationScience\\ModuleStationResearchLab.cfg",
+   "bytes": 2016,
+   "sha256": "b3307b95f2fa5d1659b4bf6506894aa4ca87d6c2cc8a390f0d5b435d5280ac65"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\CompatibilityPacks\\StationScience\\ModuleStationScienceCyclotron.cfg",
+   "bytes": 2202,
+   "sha256": "447b6a5828739c16d1dfa86239572f5a29c64c104a631b6c5bd2d75e1c47ed8d"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\CompatibilityPacks\\StationScience\\ModuleStationScienceSpectrometron.cfg",
+   "bytes": 2225,
+   "sha256": "4caeea86cdfa4edf72772a35e4e085a7ea04ef317bae6d648aa8e43c97e20c86"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\CompatibilityPacks\\StationScience\\ModuleStationScienceZoologyBay.cfg",
+   "bytes": 2568,
+   "sha256": "50896939403d308c07b5d80445d067e25fd2c3aa42f090e0d327c5b9f34ff5a6"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\Localization\\zh-cn.cfg",
+   "bytes": 73429,
+   "sha256": "eb43860c5411551f3419937bcd2f61a7d3435e780935b7ff68b8d4e624e4b118"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\CrewRotation.cfg",
+   "bytes": 2901,
+   "sha256": "2a01a06563b1808c3b52bec70d67f7a5ea957a730f95c985a26ffca796c6926b"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\Evacuate.cfg",
+   "bytes": 2985,
+   "sha256": "54299f4dd1db67d7db3e42ec9bdf7fbb18807918a1d5c0fff897165c8cc7483d"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\ExtraCrewCapacity.cfg",
+   "bytes": 2437,
+   "sha256": "e0327a23ae9ba8e7a792530f1cbaf2ced10aa9883e207287ffda30249aca6e19"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\LSResupply.cfg",
+   "bytes": 2750,
+   "sha256": "df5ef6a80c214e4665c3792c1bdda09228498bf1005bfc11816c85a09fe501e4"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\MedicalEmergency.cfg",
+   "bytes": 2451,
+   "sha256": "209944bce2fc3212fdf2375991b1ea6c82c2da66a77e578ee5d126de1926188f"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\PayloadSpecialist.cfg",
+   "bytes": 2568,
+   "sha256": "49ee7387742a18461fa3ed07a3683862a9161f37b0d0623766e0eca01aebc102"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\RepairFaultyModule.cfg",
+   "bytes": 2846,
+   "sha256": "48ef125d9e5bc590bb29ac740b19f4694ac41f99a592b9c829f9c53e39f6953c"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\ReplaceFaultyModule.cfg",
+   "bytes": 4090,
+   "sha256": "b75f56b82764122aedb3e867e453ddff46c6e17cf1e2aeaa3cf6f9a9128d50d9"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\ReturnCrew.cfg",
+   "bytes": 1800,
+   "sha256": "07782811f75720b6eb8d984c064c3304b25bdf53cd0e626f644cb53d814e241b"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\ScienceExperimentModule.cfg",
+   "bytes": 3298,
+   "sha256": "ed79a3d5a0405440d860ebbcce848a53dc5d525451faf2c2516c9dffe1e43d78"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\MaintenanceMissions\\SurfaceSample.cfg",
+   "bytes": 3443,
+   "sha256": "1de4aa7ff48c892fe1f08f3ca3c03a1773241e7805df4714995e8b3fabd20737"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\Patches\\Strategia.cfg",
+   "bytes": 239,
+   "sha256": "d8fe00d04423ce737f43622e26d3dbcbc6d5dc87a3f438af72070b11f70a42ac"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\StationMissions\\ModuleScienceLab.cfg",
+   "bytes": 1884,
+   "sha256": "94b5b4def9daaad82a94da19b971ae89261d8b0b5544dea518812ae5f37ff853"
+  },
+  {
+   "path": "ContractPacks\\KerbinSpaceStation\\StationMissions\\StationCoreCombined.cfg",
+   "bytes": 11454,
+   "sha256": "a611887d1169119cda066228c5e35a0539eb679d0c6b2d0bd4c581f8074ce248"
+  },
+  {
+   "path": "ContractPacks\\RAD\\Agent.cfg",
+   "bytes": 657,
+   "sha256": "d26271c58c7c56c8e9706d4a57087e752fa6db4d7d609aa6eb665094dbdad875"
+  },
+  {
+   "path": "ContractPacks\\RAD\\RADcontracts.cfg",
+   "bytes": 1916,
+   "sha256": "cff77a2695a66dce3cc63e02d2382aa057833e5355de6a7c6c89381acbc6c2fd"
+  },
+  {
+   "path": "ContractPacks\\RAD\\RAD_Atmo.cfg",
+   "bytes": 5995,
+   "sha256": "2f7ef2bb6e31b1676fd87f1a57844c4572a6b47ebfdf6fe2bda0c83f35f4917d"
+  },
+  {
+   "path": "ContractPacks\\RAD\\RAD_BiomeObs.cfg",
+   "bytes": 4599,
+   "sha256": "0bf1774b24c70696a6d5834405bbacee30462b5aba3175b5d8dc8a0d7163dda9"
+  },
+  {
+   "path": "ContractPacks\\RAD\\RAD_Leftovers.cfg",
+   "bytes": 3110,
+   "sha256": "6a649d14643b1a6a0d91ff2c76c7438843a2d5e57a65e0251f4ed2ce6f4e013c"
+  },
+  {
+   "path": "ContractPacks\\RAD\\RAD_LocalFlight.cfg",
+   "bytes": 3154,
+   "sha256": "3c1ef5860619cfdf3588ee6531536574c1ffb2e49ddc47e797115fcd4316fffc"
+  },
+  {
+   "path": "ContractPacks\\RAD\\RAD_Orbital.cfg",
+   "bytes": 3217,
+   "sha256": "c428cedfc8dbb5ba356fc105f08636592707ced6ee7629248fa9bec9f95f926f"
+  },
+  {
+   "path": "ContractPacks\\RAD\\RAD_Surface.cfg",
+   "bytes": 3238,
+   "sha256": "5c57bd4fb2735dbaa09d412277795b3a03dfa157b28984c8434dda68416b4b49"
+  },
+  {
+   "path": "ContractPacks\\RAD\\RAD_SurfaceMulti.cfg",
+   "bytes": 4850,
+   "sha256": "bd49cd7a8d1635d141819c0fb22d4a43d22bac20052409b3f090b5494305e377"
+  },
+  {
+   "path": "ContractPacks\\RAD\\Localization\\zh-cn.cfg",
+   "bytes": 19514,
+   "sha256": "f594979c0742d80eb2a5ddb24c7178566a9c84ee43f5ed6d69b4318d8042d069"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\EverythingSat.cfg",
+   "bytes": 11382,
+   "sha256": "62d7d3f18704fd22fc01a6b86c6b93c8e4004adfb427a654e3feb7c07d2cfb05"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\GasGiantRelay.cfg",
+   "bytes": 2613,
+   "sha256": "6072b18621456091338a177a90c0e8d0d419c8266a9be58488ac9e9bf9aba556"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\InnerPlanetRelay.cfg",
+   "bytes": 3859,
+   "sha256": "e5d915eae01876f1370929f4fac7a3495097382118097b48c1a09b6170523a1b"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\InnerSystemSat.cfg",
+   "bytes": 5354,
+   "sha256": "3483e8b145270bbd004a811b622e231a7572da663cf5840718e9c877e7522c25"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\KerbinRelay.cfg",
+   "bytes": 4731,
+   "sha256": "42e76bafe5f29eb528cf922518a50e358f8775190dc7852f9e0ac14b3a3b5669"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\KerbinRelay_4sat.cfg",
+   "bytes": 6356,
+   "sha256": "f6b511cf0c95bfd974793a76acb4b80bbdf606f70127c76bf79ab0c31d3d0daa"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\MoonDish.cfg",
+   "bytes": 4245,
+   "sha256": "54262505d57024f627dd6f9a391fb3c224b4c7e9312fb662a3ed10f9f1a03e61"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\MoonRelay.cfg",
+   "bytes": 2529,
+   "sha256": "d35634f753b5897e7afa700edbb5a35b2c529ff32c8429170d6abef6b9ec89b9"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\OuterPlanetRelay.cfg",
+   "bytes": 3766,
+   "sha256": "43410ba6f48f335d61140d57abc5bd1ffbcff333e96a76f35463ad8ad3bc541c"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\OuterSystemSat.cfg",
+   "bytes": 7773,
+   "sha256": "e5fb818a35706b417e2b81f15a21d257f430259e9589f669e43940c5a343e90f"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\PlanetMoonRelay.cfg",
+   "bytes": 2625,
+   "sha256": "1417c740c901f3dd01924999a915c6ebf08b619c9726c8ccc080ab1525cb8934"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\RemoteTech.cfg",
+   "bytes": 291,
+   "sha256": "5a04ae974e04d53eac40a7bf04359a56a54429288977a707558cfbce2c4c7de3"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\Agencies\\Agents.cfg",
+   "bytes": 453,
+   "sha256": "dfbba8ab85749bbce45b0cdef869b028f67480fb9c0d8c06a80cec992c2d43e1"
+  },
+  {
+   "path": "ContractPacks\\RemoteTech\\Localization\\zh-cn.cfg",
+   "bytes": 20640,
+   "sha256": "c4d2dbaa7cc150a9472c2e4221c2d71febe38cfd86d371f26797b6577bc9109e"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Asteroid.cfg",
+   "bytes": 2876,
+   "sha256": "5f4c722c34fdb8957cd9af9a6b17aed438b27f8d9d7aabc67dc4b5311a8286a5"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Attraction.cfg",
+   "bytes": 3079,
+   "sha256": "98050c181155505a4bf5ea3a997bc6811472d9aace8bc3e423694aa00666280d"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\AttractionReturnHome.cfg",
+   "bytes": 2670,
+   "sha256": "c2c5ba760cfb4b41332b8b1a763db2d7fc7cbab8f861074ccd4b1de6e99af066"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Base.cfg",
+   "bytes": 2711,
+   "sha256": "ba70f569c180728ad673e6f0314ebd6f69bcaa10fd896ab18d407162bc0c3211"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\CasinoBuilding.cfg",
+   "bytes": 3146,
+   "sha256": "d7783c5c8b98843da2817e057245ff0659070f15a840b0d4f3f223937102ac58"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\FirstTourist.cfg",
+   "bytes": 2013,
+   "sha256": "7e9e42e4a5ce734c89f8003e2697ef017b45e8844eb92b7e6706531732018030"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\GasGiantMoons.cfg",
+   "bytes": 3137,
+   "sha256": "972e67bb99650b601171e5466a29794f6403db46142c742cddd8e832ceb73c3f"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\HotelBuilding.cfg",
+   "bytes": 2784,
+   "sha256": "4bf38a1a05546d3e9c57ce6f877e05db71f51f0051ce60dd93d72d060e64abdc"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\InvestorTour.cfg",
+   "bytes": 9326,
+   "sha256": "7fb49ee5378c7116bc8459dfed7e34142096140dd31ab0be3ebb96ca7ddb72e3"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\LowOrbit.cfg",
+   "bytes": 2569,
+   "sha256": "6a54becca6e5000fd4f94e547c10377d1be56a8795b01b6bc208d3e2748753e5"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\MoonLandings.cfg",
+   "bytes": 3041,
+   "sha256": "4d0f9c7b2d66c8c46406dcbc23b904d37f4422192b7390184087b6e7c7973568"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Moons.cfg",
+   "bytes": 2946,
+   "sha256": "572bc95bdc56a7d02f50337926b568fa1a91d91cc2bf2bf0709dbd82ac10df2a"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\SpaceCamp.cfg",
+   "bytes": 4453,
+   "sha256": "bba3e1010f2b3a30b4f5a61e1964b42df6ed1667ac6163a9fcfdf1c075f0c897"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Station.cfg",
+   "bytes": 2715,
+   "sha256": "5edb9317962e53611e3c78ea553488801071d8befc100437999ee89040ee4012"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\SubOrbital.cfg",
+   "bytes": 5862,
+   "sha256": "5f439e62af9b7c1596225f860228ebe9882705dd59810636a68e9c2db66b6aec"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Tourism.cfg",
+   "bytes": 1267,
+   "sha256": "c6581058e631ce648cb51bd3c8cd88038d86a6a5396cb38db3ed59b976b6de9d"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\TwoMoons.cfg",
+   "bytes": 3201,
+   "sha256": "9bc68ea45056df7f57fe337380a87e0b53a306742f3f9c1cd0ec2e7904f3c6f6"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Agencies\\Agents.cfg",
+   "bytes": 382,
+   "sha256": "6e0d5d1a13e0bc03dbb3bc8dbfd9ac3d60aacc98e7f2ef7d3361aa42449cff14"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Localization\\zh-cn.cfg",
+   "bytes": 28218,
+   "sha256": "4cc41d79afbfb4c8e4ff842be30671aeb1c3b6e777c4239b063c5d2660802514"
+  },
+  {
+   "path": "ContractPacks\\Tourism\\Patches\\Strategia.cfg",
+   "bytes": 271,
+   "sha256": "b0a59c0c23cf41046b23f3dd53113a13c15fd2b14ec522dab39f57a88b286391"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus-Apollo.cfg",
+   "bytes": 2569,
+   "sha256": "9c8c4118753dd96318f86ab5ff34c5c32bbdd808e9899a2a0c797c7d264336cf"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus-FirstSteps.cfg",
+   "bytes": 1326,
+   "sha256": "ff544b508da0b3247f01111aa9777e1ea9da4505cb221befda33f339d4b6e1ae"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus-FlyBy.cfg",
+   "bytes": 2047,
+   "sha256": "5e78602bffea31701079cfda96ac84c9d8d75cf377c3fa93938ee6d420641840"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus-Gemini.cfg",
+   "bytes": 2336,
+   "sha256": "552a53ded38c50fc8bbf48dba5d4e0eca73e3e3c10866662db482fde24629d28"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus-Landing.cfg",
+   "bytes": 1743,
+   "sha256": "3c5ab5729ed5cc4be22802bc54338982feeed2c9df1038c590552b9c47bbc70a"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus-Orbit.cfg",
+   "bytes": 1493,
+   "sha256": "d2a96de06683e18e4f8fda34e33d9b82a86f314046fb819c05b084bdb79524e4"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus-OrbitalManoeuvres.cfg",
+   "bytes": 2238,
+   "sha256": "7eb1f9bb6fafccf2457506ad9fd1bcae13af762e5aafcea18c44c276c7d309bb"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus-ReachSpace.cfg",
+   "bytes": 1109,
+   "sha256": "fc0c35dd48e248000a67b9b7df31c60875763e7a5f5a5782c55780f04db854cb"
+  },
+  {
+   "path": "ContractPacks\\ExplorationPlus.cfg",
+   "bytes": 243,
+   "sha256": "84854f2103a03f73269993700c1aea5a09db9b71e83841c15a29118601f759a8"
+  },
+  {
+   "path": "ContractPacks\\Localization\\zh-cn.cfg",
+   "bytes": 16035,
+   "sha256": "97ab230a3fd50e346b11afa400ca6b48d3ae6b01756a810803cd17a6cae46069"
+  },
+  {
+   "path": "ContractConfigurator\\Localization\\zh-cn.cfg",
+   "bytes": 29317,
+   "sha256": "58c00fda7f6a4c08e616acb62dce86593c211d7b19cc0237de31ba3b651eb68d"
+  }
+ ]
+}
