@@ -74,13 +74,13 @@ KSP 的自定义任务由 **ContractConfigurator**（CC）驱动。任务包本�
 
 ## 技术路线
 
-ContractConfigurator 的任务包文本**不走 KSP 的 `#LOC` 机制**，这是关键差异。
+ContractConfigurator 的任务包文本**不走 KSP 的部件本地化流程**，需要用 `Format()` 表达式或 `#` 词典键。
 
-> ⚠️ 待复核：复查发现本机数据与该论断存在矛盾（第三方 Tinygrox 用 `#LOC_` 的补丁实际显示为中文）。"`#LOC_` 完全失效"可能表述过强，建议按 [复查报告](docs/复查报告-2026-12-25.md) 第五节做一次 A/B 对照后再定论。
+> ✅ 已复核（2026-12-25）：A/B 爬取 319 个合同类型的 CC 调试转储，**`#LOC_` / `#cp` 值全部被解析为中文、0 条未解析**（含 ScanSatOfficial、ResearchBodies 等第三方包旁证）。因此「`#LOC_` 完全失效」表述不成立；`Format()` 是可控主方案，但并非唯一解。详见 [A/B 对照](docs/A-B对照-#LOC-vs-Format.md)。
 
-### 为什么不能用 `#LOC_`
+### 为什么 `Format()` 是主方案
 
-CC 的 `ConfiguredContract.GetTitle()` 直接返回 `title` 字段：
+CC 的 `ConfiguredContract.GetTitle()` 直接返回 `title` 字段（不再二次 `Localizer`）：
 
 ```csharp
 protected override string GetTitle()
@@ -89,7 +89,9 @@ protected override string GetTitle()
 }
 ```
 
-所以 `title = #LOC_xxx` 会原样显示键名。
+所以 `title` 里放的**必须已经是可显示的文本**。`Format()` 在字段解析阶段就把词典值取出来填好，因此可靠、可控（键集中、易校验）。
+
+> 注：`#` 值（`#LOC_` / `#cp`）在载入阶段也会被解析（见上方 A/B 复核），所以 `title = #LOC_xxx` 在键存在时同样能显示中文；「完全失效」的旧说法不成立。
 
 ### 正确做法：`Format()` 表达式
 
@@ -156,6 +158,7 @@ ContractPacks-CN/
 |---|---|
 | [`docs/安装说明.md`](docs/安装说明.md) | 前置版本、安装/冲突/排错/回滚 |
 | [`docs/复查报告-2026-12-25.md`](docs/复查报告-2026-12-25.md) | 只读复查：完整性核验、覆盖冲突、缺陷清单 |
+| [`docs/A-B对照-#LOC-vs-Format.md`](docs/A-B对照-#LOC-vs-Format.md) | `#LOC` 与 `Format()` 的 A/B 爬取结论 |
 | [`docs/任务包清单.md`](docs/任务包清单.md) | 8 个包的清单、主题、术语、推进顺序 |
 | [`docs/字段覆盖范围.md`](docs/字段覆盖范围.md) | 5 种块的 title 语义、字段处理规则、待确认项 |
 | [`docs/术语表.md`](docs/术语表.md) | 统一译法（权威） |
